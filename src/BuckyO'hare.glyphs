@@ -4907,27 +4907,22 @@ layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (200,600);
+pos = (300,600);
 ref = pixel;
 },
 {
 alignment = -1;
-pos = (200,500);
+pos = (300,500);
 ref = pixel;
 },
 {
 alignment = -1;
-pos = (200,400);
+pos = (300,400);
 ref = pixel;
 },
 {
 alignment = -1;
-pos = (200,300);
-ref = pixel;
-},
-{
-alignment = -1;
-pos = (200,0);
+pos = (300,300);
 ref = pixel;
 },
 {
@@ -4942,7 +4937,7 @@ ref = pixel;
 },
 {
 alignment = -1;
-pos = (300,300);
+pos = (500,0);
 ref = pixel;
 },
 {
@@ -4952,12 +4947,22 @@ ref = pixel;
 },
 {
 alignment = -1;
-pos = (400,400);
+pos = (500,300);
 ref = pixel;
 },
 {
 alignment = -1;
-pos = (400,500);
+pos = (500,400);
+ref = pixel;
+},
+{
+alignment = -1;
+pos = (500,500);
+ref = pixel;
+},
+{
+alignment = -1;
+pos = (500,600);
 ref = pixel;
 },
 {
@@ -4967,17 +4972,12 @@ ref = pixel;
 },
 {
 alignment = -1;
-pos = (300,600);
+pos = (400,500);
 ref = pixel;
 },
 {
 alignment = -1;
-pos = (300,500);
-ref = pixel;
-},
-{
-alignment = -1;
-pos = (300,400);
+pos = (400,400);
 ref = pixel;
 }
 );
